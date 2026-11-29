@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 14:11:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:55:32 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - November 29, 2026</title>
+      <description>Telegram urges older-iOS iPhone users to update on an unsupported hacking claim, Apple shifts to repairing cracked iPhone Duos first as a Duo screen fails on a livestream, BMW explains skipping CarPlay Ultra, Rosetta survives macOS 27 upgrades, and GTA VI crawls on Apple silicon at three to six frames a second.</description>
+      <pubDate>Sun, 29 Nov 2026 12:18:08 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-november-29-2026-2026-11-29</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-november-29-2026-2026-11-29.mp3" length="2859006" type="audio/mpeg"/>
+      <itunes:duration>355</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - November 28, 2026</title>
       <description>OpenAI countersues Apple over trade secrets, Chile seeks an 80 million dollar fine and an App Store overhaul, Apple tops China&#x27;s Double 11 chart in a falling market, a red HomePod mini 2 box surfaces, and a leaker claims iPhone 18 production slipped to January.</description>
