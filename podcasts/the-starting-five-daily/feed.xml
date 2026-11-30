@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 14:55:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:39:16 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - November 30, 2026</title>
+      <description>Daily coverage of the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton basketball with Pippa and Theadore.</description>
+      <pubDate>Mon, 30 Nov 2026 10:47:20 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-november-30-2026-2026-11-30</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-november-30-2026-2026-11-30.mp3" length="6231678" type="audio/mpeg"/>
+      <itunes:duration>776</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - November 29, 2026</title>
       <description>Pippa and Theadore on Ohio State&#x27;s record 45-0 rout of Michigan, South Carolina&#x27;s last-second Palmetto Bowl loss at Clemson, the shorthanded Pistons hosting Orlando, and Dayton&#x27;s shot at ranked Memphis.</description>

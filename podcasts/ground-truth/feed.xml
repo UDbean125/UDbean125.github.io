@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 14:55:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:39:16 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - November 30, 2026</title>
+      <description>FEMA approves more than one point four billion dollars for recovery and resilience with Camden and New York awards, Savannah wins an eleven point three million dollar INFRA grant for Project DeRenne, Georgia airports receive nearly fifty million dollars, and new research tests AI inspection and BIM classification.</description>
+      <pubDate>Mon, 30 Nov 2026 11:19:47 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-november-30-2026-2026-11-30</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-november-30-2026-2026-11-30.mp3" length="6066174" type="audio/mpeg"/>
+      <itunes:duration>755</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - November 29, 2026</title>
       <description>Pike County puts a three to four billion dollar public price tag on the PORTS data center campus, PennDOT funds eight Pennsylvania airports, Virginia makes a record two hundred thirty one million dollar housing round, and West Virginia funds rural health technology in Boone County.</description>
