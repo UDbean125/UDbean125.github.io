@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 14:39:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:11:37 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 1, 2026</title>
+      <description>Apple signs news publishers for Siri AI, launches five (PRODUCT)RED editions for World AIDS Day, fixes a Siri AI privacy bug in iOS 27.3 beta 3, debuts Podcasts Replay alongside Music Replay 26, and COO Sabih Khan sells 38.8 million dollars in stock.</description>
+      <pubDate>Tue, 01 Dec 2026 12:19:22 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-1-2026-2026-12-01</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-1-2026-2026-12-01.mp3" length="3634878" type="audio/mpeg"/>
+      <itunes:duration>451</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - November 30, 2026</title>
       <description>An unofficial project runs iOS on a 2012 iPod nano, Florida and Rhode Island signal no Wallet driver&#x27;s licences soon, Apple drops trust in emSign certificates today, iOS 27.3 beta files suggest the iPhone Duo face unlock is not Face ID, and Apple shipped 40 security updates across seven version lines this year.</description>

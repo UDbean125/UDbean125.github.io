@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 14:39:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:11:37 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 1, 2026</title>
+      <description>Baltimore opens the Stoler Center for Advanced Medicine, Oak Ridge lands a thirty eight point nine million dollar Y twelve award, North Carolina unlocks seventy five million dollars for the Global TransPark, and Coweta County sends a seventeen billion dollar data center campus to the voters.</description>
+      <pubDate>Tue, 01 Dec 2026 11:18:32 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-1-2026-2026-12-01</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-1-2026-2026-12-01.mp3" length="4747902" type="audio/mpeg"/>
+      <itunes:duration>591</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - November 30, 2026</title>
       <description>FEMA approves more than one point four billion dollars for recovery and resilience with Camden and New York awards, Savannah wins an eleven point three million dollar INFRA grant for Project DeRenne, Georgia airports receive nearly fifty million dollars, and new research tests AI inspection and BIM classification.</description>
