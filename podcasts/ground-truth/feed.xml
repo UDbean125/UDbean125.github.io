@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 14:11:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:11:45 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 2, 2026</title>
+      <description>JFK Terminal Six opens its first phase, New Brunswick lands a major housing award, Virginia doubles its flood preparedness fund, plus an AI governance wake up call for construction.</description>
+      <pubDate>Wed, 02 Dec 2026 11:15:49 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-2-2026-2026-12-02</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-2-2026-2026-12-02.mp3" length="11005182" type="audio/mpeg"/>
+      <itunes:duration>686</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 1, 2026</title>
       <description>Baltimore opens the Stoler Center for Advanced Medicine, Oak Ridge lands a thirty eight point nine million dollar Y twelve award, North Carolina unlocks seventy five million dollars for the Global TransPark, and Coweta County sends a seventeen billion dollar data center campus to the voters.</description>

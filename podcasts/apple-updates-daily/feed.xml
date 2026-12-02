@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</description>
     <language>en-us</language>
     <copyright>Bryan Hennigan</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 14:11:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:11:45 GMT</lastBuildDate>
     <itunes:author>Bryan Hennigan</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 2, 2026</title>
+      <description>Warren Buffett dies at 96 and Apple pays tribute, Apple wins its 502 million dollar Optis appeal in the UK, BOE races Samsung to supply OLED iPad Air panels, Claude arrives on Apple Watch, and Messenger and Honda join the car.</description>
+      <pubDate>Wed, 02 Dec 2026 12:15:36 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-2-2026-2026-12-02</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-2-2026-2026-12-02.mp3" length="6787710" type="audio/mpeg"/>
+      <itunes:duration>422</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 1, 2026</title>
       <description>Apple signs news publishers for Siri AI, launches five (PRODUCT)RED editions for World AIDS Day, fixes a Siri AI privacy bug in iOS 27.3 beta 3, debuts Podcasts Replay alongside Music Replay 26, and COO Sabih Khan sells 38.8 million dollars in stock.</description>
