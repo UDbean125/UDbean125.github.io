@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 16:07:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:11:18 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 3, 2026</title>
+      <description>Metropolitan Park wins design approval in Queens, the Navy awards four billion dollars in shipyard contracts for Maine and Virginia, Stafford County denies a data center, and Google formalizes seventeen billion dollars in Georgia.</description>
+      <pubDate>Thu, 03 Dec 2026 11:16:23 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-3-2026-2026-12-03</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-3-2026-2026-12-03.mp3" length="13833342" type="audio/mpeg"/>
+      <itunes:duration>863</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 2, 2026</title>
       <description>JFK Terminal Six opens its first phase, New Brunswick lands a major housing award, Virginia doubles its flood preparedness fund, plus an AI governance wake up call for construction.</description>

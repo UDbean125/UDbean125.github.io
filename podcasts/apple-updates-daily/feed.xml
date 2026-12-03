@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 16:07:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:11:18 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 3, 2026</title>
+      <description>Apple Stores run short on iPhone Duo repair parts, Apple prepares its online store for AI shopping agents, the All Day Long accessibility film lands, the iPhone 20 Pro may keep its bezels, and four Arcade games launch today.</description>
+      <pubDate>Thu, 03 Dec 2026 12:15:53 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-3-2026-2026-12-03</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-3-2026-2026-12-03.mp3" length="7581054" type="audio/mpeg"/>
+      <itunes:duration>472</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 2, 2026</title>
       <description>Warren Buffett dies at 96 and Apple pays tribute, Apple wins its 502 million dollar Optis appeal in the UK, BOE races Samsung to supply OLED iPad Air panels, Claude arrives on Apple Watch, and Messenger and Honda join the car.</description>
