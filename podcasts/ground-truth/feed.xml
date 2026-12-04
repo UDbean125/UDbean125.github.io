@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 14:11:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 4, 2026</title>
+      <description>PNK plans a 4.6 million square foot logistics park in Schuylkill County, Baltimore explores a convention center district at Camden Yards, Michigan builds new behavioral health capacity, and Fairfax County learns the Plaza 500 data center can proceed with or without its substation.</description>
+      <pubDate>Fri, 04 Dec 2026 11:15:56 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-4-2026-2026-12-04</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-4-2026-2026-12-04.mp3" length="9813630" type="audio/mpeg"/>
+      <itunes:duration>612</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 3, 2026</title>
       <description>Metropolitan Park wins design approval in Queens, the Navy awards four billion dollars in shipyard contracts for Maine and Virginia, Stafford County denies a data center, and Google formalizes seventeen billion dollars in Georgia.</description>
