@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 14:11:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:11:30 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 5, 2026</title>
+      <description>GE Aerospace wins final approval in Niskayuna, two century old rail bridges move into construction, Lotus Bakeries expands in North Carolina, and Graitec Advance Design 2027.1 brings reusable AI workflows to structural teams.</description>
+      <pubDate>Sat, 05 Dec 2026 11:16:25 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-5-2026-2026-12-05</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-5-2026-2026-12-05.mp3" length="11597310" type="audio/mpeg"/>
+      <itunes:duration>723</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 4, 2026</title>
       <description>PNK plans a 4.6 million square foot logistics park in Schuylkill County, Baltimore explores a convention center district at Camden Yards, Michigan builds new behavioral health capacity, and Fairfax County learns the Plaza 500 data center can proceed with or without its substation.</description>

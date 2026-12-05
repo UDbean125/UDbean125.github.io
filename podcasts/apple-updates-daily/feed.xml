@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 14:11:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:11:29 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 5, 2026</title>
+      <description>AppleCare+ prices rise for several Macs, three more LG Home Collection accessories go on sale, the Ninth Circuit refuses Apple&#x27;s early Apple Pay appeal, Apple TV earns 15 Critics Choice nominations and two AFI honors, and a Fraggle Rock holiday special arrives.</description>
+      <pubDate>Sat, 05 Dec 2026 12:15:37 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-5-2026-2026-12-05</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-5-2026-2026-12-05.mp3" length="7819134" type="audio/mpeg"/>
+      <itunes:duration>487</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 4, 2026</title>
       <description>Apple names its 2026 App Store Award winners, iPhone Duo passes 400,000 optimized apps, Jon Prosser seeks a trial delay, Apple pulls 19 fake Meta Ads Manager apps, and Apple Music goes native in BMW and MINI cars.</description>
