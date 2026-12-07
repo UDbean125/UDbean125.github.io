@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 14:11:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:11:42 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 7, 2026</title>
+      <description>Micron passes 600 workers in Clay, Baltimore awards the 95 million dollar Key Bridge final design contract, Dean Extreme Steel opens in Ladysmith, Rough Country invests 30 million dollars in Newbern, and Alabama awards the SR 52 phase two widening.</description>
+      <pubDate>Mon, 07 Dec 2026 11:16:56 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-7-2026-2026-12-07</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-7-2026-2026-12-07.mp3" length="10628862" type="audio/mpeg"/>
+      <itunes:duration>663</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 6, 2026</title>
       <description>Amazon wins final approval for a 3.2 million square foot warehouse in Wawayanda, BridgeWay Station breaks ground on phase two in Mauldin, Vestavia Hills turns reclaimed mine land into civic ground, and Dayton backs a 100 million dollar food plant.</description>
