@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 14:11:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:30:06 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 8, 2026</title>
+      <description>Morristown Medical Centers 1.6 billion dollar expansion heads to planners, PennDOT starts prep work on the 213 million dollar I-83 York widening, Interstate Capital plans 1.5 billion dollars in northwest Ohio, Garden City wins 53 million dollars for a new lay berth, and Lexington County and Acworth land final round Safe Streets awards.</description>
+      <pubDate>Tue, 08 Dec 2026 11:16:02 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-8-2026-2026-12-08</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-8-2026-2026-12-08.mp3" length="13300734" type="audio/mpeg"/>
+      <itunes:duration>830</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 7, 2026</title>
       <description>Micron passes 600 workers in Clay, Baltimore awards the 95 million dollar Key Bridge final design contract, Dean Extreme Steel opens in Ladysmith, Rough Country invests 30 million dollars in Newbern, and Alabama awards the SR 52 phase two widening.</description>

@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 14:11:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:30:06 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 8, 2026</title>
+      <description>iOS 27.3 release candidates arrive with HomeView chatbot support switched on, Managed Financing can restrict a missed-payment iPhone, New Hampshire reviews Apple Watch listening features, a UK court trims Powermat&#x27;s demand, and Apple TV lands 16 Golden Globe nominations.</description>
+      <pubDate>Tue, 08 Dec 2026 12:15:53 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-8-2026-2026-12-08</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-8-2026-2026-12-08.mp3" length="7983870" type="audio/mpeg"/>
+      <itunes:duration>497</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 7, 2026</title>
       <description>Apple debates an App Store for AI agents, reshapes iOS 28 development, grows mushroom leather for future cases, and AirPods hit record-low holiday prices.</description>
