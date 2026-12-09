@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 14:30:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:11:28 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 9, 2026</title>
+      <description>Apple appeals its two billion dollar EU Spotify fine, the robotic HomeView gets quieter ahead of a late 2027 target, services stumble on Tuesday night, Self Service Repair adds Magic accessories and touchscreen MacBook Pro parts, and Berlin gets a Developer Center plus a Berlin ER return date.</description>
+      <pubDate>Wed, 09 Dec 2026 12:15:40 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-9-2026-2026-12-09</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-9-2026-2026-12-09.mp3" length="7440510" type="audio/mpeg"/>
+      <itunes:duration>463</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 8, 2026</title>
       <description>iOS 27.3 release candidates arrive with HomeView chatbot support switched on, Managed Financing can restrict a missed-payment iPhone, New Hampshire reviews Apple Watch listening features, a UK court trims Powermat&#x27;s demand, and Apple TV lands 16 Golden Globe nominations.</description>

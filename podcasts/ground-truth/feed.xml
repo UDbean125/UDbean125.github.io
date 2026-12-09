@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 14:30:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:11:29 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 9, 2026</title>
+      <description>Pennsylvania approves 521 projects for more than 260 million dollars, Spartanburg advances 6.9 billion dollars in AIB data centers, Weeks Marine wins 33.47 million dollars for Sandbridge Beach, and Construction Partners and VINCI Energies close Carolinas and Georgia deals.</description>
+      <pubDate>Wed, 09 Dec 2026 11:18:08 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-9-2026-2026-12-09</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-9-2026-2026-12-09.mp3" length="9724542" type="audio/mpeg"/>
+      <itunes:duration>606</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 8, 2026</title>
       <description>Morristown Medical Centers 1.6 billion dollar expansion heads to planners, PennDOT starts prep work on the 213 million dollar I-83 York widening, Interstate Capital plans 1.5 billion dollars in northwest Ohio, Garden City wins 53 million dollars for a new lay berth, and Lexington County and Acworth land final round Safe Streets awards.</description>
