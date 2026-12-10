@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 14:11:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 10, 2026</title>
+      <description>Pippa and Theadore on Virginia&#x27;s 185 million dollar Interstate 81 award, Georgia&#x27;s record 44 million dollar transportation bank round, Dare County&#x27;s 45 million dollar beach agreement, Philadelphia&#x27;s Hardy Williams Village opening, workforce housing around the Malta chip fabs, and Hollis Maine pressing pause on data centers.</description>
+      <pubDate>Thu, 10 Dec 2026 11:20:35 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-10-2026-2026-12-10</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-10-2026-2026-12-10.mp3" length="12934014" type="audio/mpeg"/>
+      <itunes:duration>807</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 9, 2026</title>
       <description>Pennsylvania approves 521 projects for more than 260 million dollars, Spartanburg advances 6.9 billion dollars in AIB data centers, Weeks Marine wins 33.47 million dollars for Sandbridge Beach, and Construction Partners and VINCI Energies close Carolinas and Georgia deals.</description>

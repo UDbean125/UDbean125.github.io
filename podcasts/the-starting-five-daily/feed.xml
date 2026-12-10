@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 14:11:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 10, 2026</title>
+      <description>Pippa and Theadore on Jeremiah Smith leaving the door open to a senior season at Ohio State, Jahmyr Gibbs sitting out Wednesday&#x27;s Lions walkthrough, the Pistons ruling five players out for tonight in Philadelphia, South Carolina&#x27;s three All-SEC honorees, and South Florida&#x27;s overtime escape ahead of Saturday at Dayton.</description>
+      <pubDate>Thu, 10 Dec 2026 10:43:26 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-10-2026-2026-12-10</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-10-2026-2026-12-10.mp3" length="15228414" type="audio/mpeg"/>
+      <itunes:duration>950</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 9, 2026</title>
       <description>Pippa and Theadore on Jeremiah Smith&#x27;s Walter Camp win and Ohio State&#x27;s All-Big Ten haul, the Lions&#x27; Wagner and Pacheco dominoes tied to Gibbs, the Pistons&#x27; Tuesday practice absences before Philadelphia, South Carolina&#x27;s player-voted team awards, and Dayton&#x27;s South Florida test.</description>

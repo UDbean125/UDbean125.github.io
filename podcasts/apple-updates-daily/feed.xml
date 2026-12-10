@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 14:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 10, 2026</title>
+      <description>iPhone Duo hits nearly every US Apple Store, Apple Maps expands Look Around across the UK and Flyover to 150-plus places, Apple may sell both curved and flat Pro iPhones in 2027, and iOS 27.3 heads for a December 14 launch with a Quest lab bundle and a blunter Find My warning.</description>
+      <pubDate>Thu, 10 Dec 2026 12:19:25 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-10-2026-2026-12-10</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-10-2026-2026-12-10.mp3" length="6562302" type="audio/mpeg"/>
+      <itunes:duration>408</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 9, 2026</title>
       <description>Apple appeals its two billion dollar EU Spotify fine, the robotic HomeView gets quieter ahead of a late 2027 target, services stumble on Tuesday night, Self Service Repair adds Magic accessories and touchscreen MacBook Pro parts, and Berlin gets a Developer Center plus a Berlin ER return date.</description>
