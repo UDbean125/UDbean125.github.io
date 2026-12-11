@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 11:16:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:11:15 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 11, 2026</title>
+      <description>Pippa and Theadore on the iPhone Duo surviving one million folds in CNET&#x27;s test, HomeView 27.3 opening the door to ChatGPT, Claude and Gemini, YouTube going spatial, ChatGPT and Gemini topping Apple&#x27;s 2026 download charts, and a judge giving OpenAI&#x27;s Tang Tan 600 files of homework.</description>
+      <pubDate>Fri, 11 Dec 2026 12:15:20 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-11-2026-2026-12-11</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-11-2026-2026-12-11.mp3" length="6727933" type="audio/mpeg"/>
+      <itunes:duration>383</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 10, 2026</title>
       <description>iPhone Duo hits nearly every US Apple Store, Apple Maps expands Look Around across the UK and Flyover to 150-plus places, Apple may sell both curved and flat Pro iPhones in 2027, and iOS 27.3 heads for a December 14 launch with a Quest lab bundle and a blunter Find My warning.</description>
