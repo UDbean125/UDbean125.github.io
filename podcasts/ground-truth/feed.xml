@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 17:44:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:16:55 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,12 +24,22 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Ground Truth - December 11, 2026</title>
+      <description>Pippa and Theadore on Veolia&#x27;s 63 million dollar Bergen County water groundbreaking, North Carolina&#x27;s 51 million dollar rural infrastructure grants and Bogue Banks nourishment, the 600 million dollar Colleton County Lighthouse DC approval, CARTA&#x27;s Shipwatch Square groundbreaking, and Cincinnati Metro&#x27;s 28.9 million dollar transit fund awards.</description>
+      <pubDate>Fri, 11 Dec 2026 11:16:05 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-11-2026-2026-12-11</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-11-2026-2026-12-11.mp3" length="13583865" type="audio/mpeg"/>
+      <itunes:duration>816</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ground Truth - December 10, 2026</title>
       <description>Pippa and Theadore on Virginia&#x27;s 185 million dollar Interstate 81 award, Georgia&#x27;s record 44 million dollar transportation bank round, Dare County&#x27;s 45 million dollar beach agreement, Philadelphia&#x27;s Hardy Williams Village opening, workforce housing around the Malta chip fabs, and Hollis Maine pressing pause on data centers.</description>
       <pubDate>Thu, 10 Dec 2026 11:20:35 GMT</pubDate>
       <guid isPermaLink="false">ground-truth-december-10-2026-2026-12-10</guid>
       <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-10-2026-2026-12-10.mp3" length="13427193" type="audio/mpeg"/>
-      <itunes:duration>839</itunes:duration>
+      <itunes:duration>807</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

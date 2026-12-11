@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 17:44:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:16:55 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 11, 2026</title>
+      <description>Pippa and Theadore on the Pistons routing the East-leading 76ers in Philadelphia without Cunningham and Duren, Jahmyr Gibbs missing a second straight Lions practice ahead of Friday&#x27;s designation, Jeremiah Smith winning AP Player of the Year as the Heisman top ten is completed, Dylan Stewart declaring for the NFL draft and skipping South Carolina&#x27;s bowl, and South Florida&#x27;s visit to Dayton.</description>
+      <pubDate>Fri, 11 Dec 2026 10:43:28 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-11-2026-2026-12-11</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-11-2026-2026-12-11.mp3" length="14602702" type="audio/mpeg"/>
+      <itunes:duration>875</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 10, 2026</title>
       <description>Pippa and Theadore on Jeremiah Smith leaving the door open to a senior season at Ohio State, Jahmyr Gibbs sitting out Wednesday&#x27;s Lions walkthrough, the Pistons ruling five players out for tonight in Philadelphia, South Carolina&#x27;s three All-SEC honorees, and South Florida&#x27;s overtime escape ahead of Saturday at Dayton.</description>
