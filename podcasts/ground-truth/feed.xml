@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 11:16:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:23:38 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 12, 2026</title>
+      <description>NCDOT awards 269.2 million dollars for Asheville I-26 Connector, the Navy awards 154 million dollars for Camp Lejeune Marine Raider facilities, Lighthouse Electric invests 43 million dollars in Pennsylvania prefabrication, and western North Carolina life sciences partners commit nearly 18 million dollars.</description>
+      <pubDate>Sat, 12 Dec 2026 11:15:46 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-12-2026-2026-12-12</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-12-2026-2026-12-12.mp3" length="12064377" type="audio/mpeg"/>
+      <itunes:duration>721</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 11, 2026</title>
       <description>Pippa and Theadore on Veolia&#x27;s 63 million dollar Bergen County water groundbreaking, North Carolina&#x27;s 51 million dollar rural infrastructure grants and Bogue Banks nourishment, the 600 million dollar Colleton County Lighthouse DC approval, CARTA&#x27;s Shipwatch Square groundbreaking, and Cincinnati Metro&#x27;s 28.9 million dollar transit fund awards.</description>

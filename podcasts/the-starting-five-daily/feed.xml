@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 11:16:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:23:38 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 12, 2026</title>
+      <description>Pippa and Theadore on Jeremiah Smith winning the Maxwell and Biletnikoff awards on Heisman eve, Jahmyr Gibbs returning to practice and listed questionable for the Titans, Bobby Wagner&#x27;s expected Lions debut, the Pistons&#x27; split medical update on Jalen Duren and Cade Cunningham, South Carolina&#x27;s Birmingham Bowl practice schedule, and Dayton&#x27;s sold-out Saturday night against South Florida.</description>
+      <pubDate>Sat, 12 Dec 2026 10:43:39 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-12-2026-2026-12-12</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-12-2026-2026-12-12.mp3" length="14305533" type="audio/mpeg"/>
+      <itunes:duration>857</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 11, 2026</title>
       <description>Pippa and Theadore on the Pistons routing the East-leading 76ers in Philadelphia without Cunningham and Duren, Jahmyr Gibbs missing a second straight Lions practice ahead of Friday&#x27;s designation, Jeremiah Smith winning AP Player of the Year as the Heisman top ten is completed, Dylan Stewart declaring for the NFL draft and skipping South Carolina&#x27;s bowl, and South Florida&#x27;s visit to Dayton.</description>
