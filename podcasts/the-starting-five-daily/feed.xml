@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 14:23:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:43:39 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 13, 2026</title>
+      <description>Pippa and Theadore on Jeremiah Smith winning the Heisman Trophy, Isiah Pacheco&#x27;s activation and the Lions&#x27; game day against Tennessee, the Pistons&#x27; five-man injury report at Indiana, Pete Thamel calling LaNorris Sellers a wild card, and Dayton&#x27;s 81-77 loss to South Florida.</description>
+      <pubDate>Sun, 13 Dec 2026 10:43:17 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-13-2026-2026-12-13</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-13-2026-2026-12-13.mp3" length="14838848" type="audio/mpeg"/>
+      <itunes:duration>890</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 12, 2026</title>
       <description>Pippa and Theadore on Jeremiah Smith winning the Maxwell and Biletnikoff awards on Heisman eve, Jahmyr Gibbs returning to practice and listed questionable for the Titans, Bobby Wagner&#x27;s expected Lions debut, the Pistons&#x27; split medical update on Jalen Duren and Cade Cunningham, South Carolina&#x27;s Birmingham Bowl practice schedule, and Dayton&#x27;s sold-out Saturday night against South Florida.</description>
