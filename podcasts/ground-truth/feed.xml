@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 14:23:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:11:27 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 13, 2026</title>
+      <description>Pippa and Theadore on Parkside Commons and Blue Highways in New York, Roper Hospital topping out and Shipwatch Square in South Carolina, Cincinnati Metro grants in Ohio, Michigan NEVI charging sites, Virginias Diamond Hill substation vote, and Graitec and Autodesk AI news.</description>
+      <pubDate>Sun, 13 Dec 2026 11:15:59 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-13-2026-2026-12-13</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-13-2026-2026-12-13.mp3" length="14502393" type="audio/mpeg"/>
+      <itunes:duration>874</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 12, 2026</title>
       <description>NCDOT awards 269.2 million dollars for Asheville I-26 Connector, the Navy awards 154 million dollars for Camp Lejeune Marine Raider facilities, Lighthouse Electric invests 43 million dollars in Pennsylvania prefabrication, and western North Carolina life sciences partners commit nearly 18 million dollars.</description>
