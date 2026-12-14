@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 14:11:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:11:39 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 14, 2026</title>
+      <description>Pippa and Theadore on the Mount Vernon Trail groundbreaking in Virginia, Newport as homeport for two Arctic Security Cutters in Rhode Island, Stargate substation progress and a 15 billion dollar Air Force construction vehicle in Michigan, and Autodesk AI investment news.</description>
+      <pubDate>Mon, 14 Dec 2026 11:16:03 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-14-2026-2026-12-14</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-14-2026-2026-12-14.mp3" length="11473785" type="audio/mpeg"/>
+      <itunes:duration>685</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 13, 2026</title>
       <description>Pippa and Theadore on Parkside Commons and Blue Highways in New York, Roper Hospital topping out and Shipwatch Square in South Carolina, Cincinnati Metro grants in Ohio, Michigan NEVI charging sites, Virginias Diamond Hill substation vote, and Graitec and Autodesk AI news.</description>

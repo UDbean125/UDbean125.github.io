@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 14:11:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:11:40 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 14, 2026</title>
+      <description>Daily coverage of the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton basketball with Pippa and Theadore.</description>
+      <pubDate>Mon, 14 Dec 2026 10:43:22 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-14-2026-2026-12-14</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-14-2026-2026-12-14.mp3" length="15871208" type="audio/mpeg"/>
+      <itunes:duration>954</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 13, 2026</title>
       <description>Pippa and Theadore on Jeremiah Smith winning the Heisman Trophy, Isiah Pacheco&#x27;s activation and the Lions&#x27; game day against Tennessee, the Pistons&#x27; five-man injury report at Indiana, Pete Thamel calling LaNorris Sellers a wild card, and Dayton&#x27;s 81-77 loss to South Florida.</description>
