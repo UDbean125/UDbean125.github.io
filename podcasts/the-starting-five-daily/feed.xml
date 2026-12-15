@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:11:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:11:58 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 15, 2026</title>
+      <description>Daily coverage of the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton basketball with Pippa and Theadore.</description>
+      <pubDate>Tue, 15 Dec 2026 10:49:36 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-15-2026-2026-12-15</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-15-2026-2026-12-15.mp3" length="16050512" type="audio/mpeg"/>
+      <itunes:duration>966</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 14, 2026</title>
       <description>Daily coverage of the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton basketball with Pippa and Theadore.</description>

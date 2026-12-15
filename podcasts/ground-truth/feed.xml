@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:11:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:11:57 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 15, 2026</title>
+      <description>Spartanburg gives final approval to three AIB data centers, Westchester breaks ground on a 220 million dollar critical care tower, Painesville builds battery storage, and Richmond area housing moves in Henrico and beside Virginia Union University.</description>
+      <pubDate>Tue, 15 Dec 2026 11:24:48 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-15-2026-2026-12-15</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-15-2026-2026-12-15.mp3" length="11715705" type="audio/mpeg"/>
+      <itunes:duration>700</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 14, 2026</title>
       <description>Pippa and Theadore on the Mount Vernon Trail groundbreaking in Virginia, Newport as homeport for two Arctic Security Cutters in Rhode Island, Stargate substation progress and a 15 billion dollar Air Force construction vehicle in Michigan, and Autodesk AI investment news.</description>

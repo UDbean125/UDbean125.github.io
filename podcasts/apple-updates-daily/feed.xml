@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 14:11:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:11:57 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 15, 2026</title>
+      <description>iOS 27.3 ships with 137 security fixes, Apple Intelligence launches in China with Qwen, App Replacement arrives, the Supreme Court ends the blood oxygen appeal, and Siri Recap is delayed, with Pippa and Theadore.</description>
+      <pubDate>Tue, 15 Dec 2026 12:22:18 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-15-2026-2026-12-15</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-15-2026-2026-12-15.mp3" length="9220223" type="audio/mpeg"/>
+      <itunes:duration>539</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 14, 2026</title>
       <description>Gurman&#x27;s record 2027 roadmap with six iPhones, smart glasses and Watch redesigns, iOS 27.3 expected today, and Apple&#x27;s cross-device gaming push with Pippa and Theadore.</description>
