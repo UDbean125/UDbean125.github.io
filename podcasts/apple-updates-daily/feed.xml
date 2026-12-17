@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 14:11:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:31:34 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 17, 2026</title>
+      <description>Apple commits eight point five billion dollars to Micron memory made in Virginia, Vision Pro pickup shrinks to three stores, Apple tops smartphone production in a brutal quarter, Epic scores a document win, and Neuromancer sells a brain implant, with Pippa and Theadore.</description>
+      <pubDate>Thu, 17 Dec 2026 12:22:43 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-17-2026-2026-12-17</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-17-2026-2026-12-17.mp3" length="8261425" type="audio/mpeg"/>
+      <itunes:duration>479</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 16, 2026</title>
       <description>iOS 27.4 beta 1 brings Safari Image Search, the Hotd0g flaw is disclosed, Houston Mac minis ship, iCloud+ expands in seven Asian markets, and the ceramic iPhone rumor is corrected, with Pippa and Theadore.</description>

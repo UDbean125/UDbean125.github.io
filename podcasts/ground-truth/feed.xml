@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 14:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:31:34 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 17, 2026</title>
+      <description>PennDOT puts forty four million dollars into freight rail, NYSERDA awards sixty one million for clean energy schools, Key Bridge South Land Approach opens for bids, and Volkswagen approves the Georgia Audi plant, with Pippa and Theadore.</description>
+      <pubDate>Thu, 17 Dec 2026 11:17:35 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-17-2026-2026-12-17</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-17-2026-2026-12-17.mp3" length="12720633" type="audio/mpeg"/>
+      <itunes:duration>762</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 16, 2026</title>
       <description>AIB CLT1 clears permits in Spartanburg, LS Cable closes on its Chesapeake materials complex, Airbus breaks ground in Kinston, Georgia opens its new medical school building, and the Hudson Tunnel machines pass one thousand feet.</description>
