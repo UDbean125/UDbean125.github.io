@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 14:31:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 18, 2026</title>
+      <description>PennDOT puts five hundred twenty five million dollars into Rapid Deployment roads and thirty two million into PA SITES, New York approves two hundred twenty six million for water, and Huntsville backs the Lilly campus with a two hundred thirty million dollar TIF, with Pippa and Theadore.</description>
+      <pubDate>Fri, 18 Dec 2026 11:16:30 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-18-2026-2026-12-18</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-18-2026-2026-12-18.mp3" length="14722425" type="audio/mpeg"/>
+      <itunes:duration>888</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 17, 2026</title>
       <description>PennDOT puts forty four million dollars into freight rail, NYSERDA awards sixty one million for clean energy schools, Key Bridge South Land Approach opens for bids, and Volkswagen approves the Georgia Audi plant, with Pippa and Theadore.</description>
