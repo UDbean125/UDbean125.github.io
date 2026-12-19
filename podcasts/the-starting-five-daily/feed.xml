@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 14:11:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:11:23 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 19, 2026</title>
+      <description>Pippa and Theadore on the Pistons snapping their skid against Cleveland without Duren, the Lions getting Gibbs back for Sunday night in Minnesota, Ohio State making Blake Baker official, South Carolina&#x27;s bowl practice and Learfield deal, and Dayton&#x27;s revenge trip to Liberty.</description>
+      <pubDate>Sat, 19 Dec 2026 10:45:15 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-19-2026-2026-12-19</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-19-2026-2026-12-19.mp3" length="13747139" type="audio/mpeg"/>
+      <itunes:duration>822</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 18, 2026</title>
       <description>Pippa and Theadore on the Lions Sunday night showdown in Minnesota, the Pistons hosting Cleveland, Ohio State finalizing Blake Baker and keeping both quarterbacks, LaNorris Sellers explaining his return, and Dayton&#x27;s road test at Liberty.</description>
