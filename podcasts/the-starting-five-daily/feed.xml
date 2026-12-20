@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 14:11:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:11:22 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 20, 2026</title>
+      <description>Pippa and Theadore on the Lions at Minnesota on Sunday night with the North on the line after Chicago&#x27;s loss, the Pistons opening their road trip at Boston with Duren questionable, Ohio State&#x27;s push to keep Jeremiah Smith, South Carolina&#x27;s 2027 schedule, and Dayton&#x27;s rally falling short at Liberty.</description>
+      <pubDate>Sun, 20 Dec 2026 10:46:38 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-20-2026-2026-12-20</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-20-2026-2026-12-20.mp3" length="14109928" type="audio/mpeg"/>
+      <itunes:duration>844</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 19, 2026</title>
       <description>Pippa and Theadore on the Pistons snapping their skid against Cleveland without Duren, the Lions getting Gibbs back for Sunday night in Minnesota, Ohio State making Blake Baker official, South Carolina&#x27;s bowl practice and Learfield deal, and Dayton&#x27;s revenge trip to Liberty.</description>

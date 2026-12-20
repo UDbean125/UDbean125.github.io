@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 14:11:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:11:22 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 20, 2026</title>
+      <description>Pippa and Theadore on Alabama&#x27;s one hundred million dollar East Gadsden Connector award, Compass site work in Statesville, Google&#x27;s reaffirmed Roanoke land deal, Chesterfield fusion incentives, and a Princeton cleanroom expansion, plus verification as the digital thread.</description>
+      <pubDate>Sun, 20 Dec 2026 11:16:34 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-20-2026-2026-12-20</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-20-2026-2026-12-20.mp3" length="11756025" type="audio/mpeg"/>
+      <itunes:duration>702</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 19, 2026</title>
       <description>Scout Motors adds eight hundred million dollars in South Carolina to build an Audi vehicle, New Jersey approves billions for environmental infrastructure and two hundred thirty million for Newark Terminal B, and Autodesk maps its connected Forma workflows for twenty twenty seven, with Pippa and Theadore.</description>
