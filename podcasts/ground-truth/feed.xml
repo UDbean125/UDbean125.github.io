@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 14:11:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:11:34 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 22, 2026</title>
+      <description>Beaver Valley nuclear feasibility, Perinton bridges complete, Ohio behind the meter power approval, a Dowagiac data center permit, Connecticut corridor bonding, and a Fairfax County Parkway award.</description>
+      <pubDate>Tue, 22 Dec 2026 11:17:49 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-22-2026-2026-12-22</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-22-2026-2026-12-22.mp3" length="15371282" type="audio/mpeg"/>
+      <itunes:duration>928</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 21, 2026</title>
       <description>Pippa and Theadore on L3Harris breaking ground on its billion dollar Virginia rocket motor campus, the MTA one point seven five billion dollar signal contract, Penn Station draft assessment, New Jersey 810 megawatt battery awards, and QTS moving forward in Bessemer, Alabama.</description>
