@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 14:11:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:20:55 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 23, 2026</title>
+      <description>New York funds 426 projects, Ohio finds a 283 mile corridor feasible, Charlotte and Apex build ahead, Spartanburg approves its seventh data center, and a New Jersey truck charging deadline lands today.</description>
+      <pubDate>Wed, 23 Dec 2026 11:16:55 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-23-2026-2026-12-23</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-23-2026-2026-12-23.mp3" length="13802642" type="audio/mpeg"/>
+      <itunes:duration>830</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 22, 2026</title>
       <description>Beaver Valley nuclear feasibility, Perinton bridges complete, Ohio behind the meter power approval, a Dowagiac data center permit, Connecticut corridor bonding, and a Fairfax County Parkway award.</description>
