@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 14:20:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:11:28 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 24, 2026</title>
+      <description>Pippa and Theadore on Apple telling the court Epic&#x27;s document review proved nothing, California age confirmation for new teen Apple Accounts from January 1 with Alabama paused, Gurman&#x27;s cracked glass hint for the iPhone 20 Pro, and a DNS footnote to the Private Relay fix.</description>
+      <pubDate>Thu, 24 Dec 2026 12:17:58 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-24-2026-2026-12-24</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-24-2026-2026-12-24.mp3" length="7808357" type="audio/mpeg"/>
+      <itunes:duration>450</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 23, 2026</title>
       <description>Pippa and Theadore on CISA giving federal agencies a Christmas Day deadline for the iOS 27.3.1 backup flaw, a revised iOS 27.4 beta 1, Apple posting its South Korea App Store violations, the OLED iPad Air supplier fight, and temporary Photos albums for the holidays.</description>

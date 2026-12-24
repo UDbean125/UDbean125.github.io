@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 14:20:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:11:29 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 24, 2026</title>
+      <description>Creedmoor advances in Queens, Thruway bridges close out in the Mohawk Valley, JFK roadways complete, a fuel cell funded data center deal in Columbus Georgia, and federal design and campus awards in Virginia, plus drone inspection grants and data center digital twins.</description>
+      <pubDate>Thu, 24 Dec 2026 11:16:35 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-24-2026-2026-12-24</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-24-2026-2026-12-24.mp3" length="12142610" type="audio/mpeg"/>
+      <itunes:duration>726</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 23, 2026</title>
       <description>New York funds 426 projects, Ohio finds a 283 mile corridor feasible, Charlotte and Apex build ahead, Spartanburg approves its seventh data center, and a New Jersey truck charging deadline lands today.</description>
