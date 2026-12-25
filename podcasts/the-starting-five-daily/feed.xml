@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:11:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:23:07 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 25, 2026</title>
+      <description>Pippa and Theadore cover Amon-Ra St. Brown&#x27;s broken rib and Monday night status, Cade Cunningham&#x27;s at least two more weeks out and Jalen Duren&#x27;s no return date, Ohio State&#x27;s nine-name portal list and Quinton Cypher&#x27;s release request, South Carolina&#x27;s SP+ edge and East Carolina&#x27;s quarterback change for the Birmingham Bowl, and Dayton&#x27;s Atlantic Ten opener context.</description>
+      <pubDate>Fri, 25 Dec 2026 10:44:49 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-25-2026-2026-12-25</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-25-2026-2026-12-25.mp3" length="13885066" type="audio/mpeg"/>
+      <itunes:duration>830</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 24, 2026</title>
       <description>Pippa and Theadore cover the Pistons blowout loss in Atlanta and their Christmas break health watch, Dayton&#x27;s shorthanded nonconference finale win, Lions news on Penei Sewell and Amon-Ra St. Brown in his own words, Ohio State&#x27;s second running back portal exit, and South Carolina&#x27;s full Birmingham Bowl itinerary.</description>

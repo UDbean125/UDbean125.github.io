@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:11:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:23:07 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 25, 2026</title>
+      <description>Pippa and Theadore cover RFK stadium early sitework in Washington, a Spartanburg data center conversion, the Michigan Project Cannoli restart, New York data center law, Memphis community benefits, and the federal BUILD grant window.</description>
+      <pubDate>Fri, 25 Dec 2026 11:16:21 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-25-2026-2026-12-25</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-25-2026-2026-12-25.mp3" length="13177874" type="audio/mpeg"/>
+      <itunes:duration>791</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 24, 2026</title>
       <description>Creedmoor advances in Queens, Thruway bridges close out in the Mohawk Valley, JFK roadways complete, a fuel cell funded data center deal in Columbus Georgia, and federal design and campus awards in Virginia, plus drone inspection grants and data center digital twins.</description>
