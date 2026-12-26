@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 14:23:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:11:24 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 26, 2026</title>
+      <description>Pippa and Theadore cover Amon-Ra St. Brown&#x27;s upgrade to limited on Detroit&#x27;s Christmas Day estimate, the Pistons visiting Chicago without Cunningham and Duren again, Ohio State&#x27;s nine-name portal list and its receiver shopping list, South Carolina&#x27;s first on-site Birmingham Bowl practice, and Dayton&#x27;s Atlantic Ten opener outlook.</description>
+      <pubDate>Sat, 26 Dec 2026 10:46:03 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-26-2026-2026-12-26</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-26-2026-2026-12-26.mp3" length="14655782" type="audio/mpeg"/>
+      <itunes:duration>878</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 25, 2026</title>
       <description>Pippa and Theadore cover Amon-Ra St. Brown&#x27;s broken rib and Monday night status, Cade Cunningham&#x27;s at least two more weeks out and Jalen Duren&#x27;s no return date, Ohio State&#x27;s nine-name portal list and Quinton Cypher&#x27;s release request, South Carolina&#x27;s SP+ edge and East Carolina&#x27;s quarterback change for the Birmingham Bowl, and Dayton&#x27;s Atlantic Ten opener context.</description>

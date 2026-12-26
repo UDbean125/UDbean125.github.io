@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 14:23:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:11:24 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 26, 2026</title>
+      <description>Pippa and Theadore cover the federal PHMSA pipeline safety grants led by Shelby, North Carolina and Fairhope, Alabama, Ohio demolition grants, a Murfreesboro industrial approval, HL Mando in Opelika, and a Georgia pediatric emergency filing.</description>
+      <pubDate>Sat, 26 Dec 2026 11:17:30 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-26-2026-2026-12-26</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-26-2026-2026-12-26.mp3" length="11508242" type="audio/mpeg"/>
+      <itunes:duration>687</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 25, 2026</title>
       <description>Pippa and Theadore cover RFK stadium early sitework in Washington, a Spartanburg data center conversion, the Michigan Project Cannoli restart, New York data center law, Memphis community benefits, and the federal BUILD grant window.</description>
