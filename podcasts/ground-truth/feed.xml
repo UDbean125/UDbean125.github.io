@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 14:11:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:11:19 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 27, 2026</title>
+      <description>Pippa and Theadore cover the Port Authority award to rebuild Port Newark Berth 10 and 12, Ohio data center power tariffs for FirstEnergy and AES Ohio, a Pennsylvania permit covering 89 FirstEnergy projects, Georgia DOT November awards, and the latest Forma and Graitec AI guidance.</description>
+      <pubDate>Sun, 27 Dec 2026 11:16:08 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-27-2026-2026-12-27</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-27-2026-2026-12-27.mp3" length="13273874" type="audio/mpeg"/>
+      <itunes:duration>797</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 26, 2026</title>
       <description>Pippa and Theadore cover the federal PHMSA pipeline safety grants led by Shelby, North Carolina and Fairhope, Alabama, Ohio demolition grants, a Murfreesboro industrial approval, HL Mando in Opelika, and a Georgia pediatric emergency filing.</description>

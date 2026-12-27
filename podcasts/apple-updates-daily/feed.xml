@@ -7,7 +7,7 @@
     <description>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 14:11:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:11:19 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing on Apple news: iPhone, Mac, iPad, Apple Watch, Apple TV, Vision Pro, services, software updates and the wider Apple ecosystem, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Apple Updates - December 27, 2026</title>
+      <description>Pippa and Theadore on iOS 27.4 App Store download Live Activities in the Dynamic Island, Walmart&#x27;s Apple Pay rollout reaching its final stretch, a thinner glass back rumored for the iPhone 18, AirPods turning ten, and the touchscreen MacBook roadmap through 2029.</description>
+      <pubDate>Sun, 27 Dec 2026 12:16:30 GMT</pubDate>
+      <guid isPermaLink="false">apple-updates-december-27-2026-2026-12-27</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/apple-updates-daily/episodes/apple-updates-december-27-2026-2026-12-27.mp3" length="7974705" type="audio/mpeg"/>
+      <itunes:duration>461</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Apple Updates - December 26, 2026</title>
       <description>Pippa and Theadore on the AirDrop no-tap chain for a patched certificate flaw, the Terminus kernel tool for early iOS 27 builds, a cooler iPhone Duo forecast, a Siri Classic smart-home catch, Intel Macs losing ChatGPT support, and Apple&#x27;s new Apple Watch pep talk.</description>

@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 14:11:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:11:19 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 27, 2026</title>
+      <description>Pippa and Theadore cover the Pistons winning in Chicago behind Isaiah Joe after losing John Collins in the first minute, the Lions officially clinching a playoff spot with Amon-Ra St. Brown questionable for Monday night, Ohio State&#x27;s running back portal fit, South Carolina losing two starters before the Birmingham Bowl, and Dayton&#x27;s Atlantic Ten opener picture.</description>
+      <pubDate>Sun, 27 Dec 2026 10:44:04 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-27-2026-2026-12-27</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-27-2026-2026-12-27.mp3" length="13659786" type="audio/mpeg"/>
+      <itunes:duration>816</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 26, 2026</title>
       <description>Pippa and Theadore cover Amon-Ra St. Brown&#x27;s upgrade to limited on Detroit&#x27;s Christmas Day estimate, the Pistons visiting Chicago without Cunningham and Duren again, Ohio State&#x27;s nine-name portal list and its receiver shopping list, South Carolina&#x27;s first on-site Birmingham Bowl practice, and Dayton&#x27;s Atlantic Ten opener outlook.</description>
