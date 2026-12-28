@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 14:11:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:11:23 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 28, 2026</title>
+      <description>Pippa and Theadore on the Pistons holding off Portland without their stars, Amon-Ra St. Brown&#x27;s game-time rib decision for Monday Night Football against the Giants, Ohio State&#x27;s transfer portal shopping list, South Carolina&#x27;s final Birmingham Bowl prep, and Dayton&#x27;s Atlantic 10 opener.</description>
+      <pubDate>Mon, 28 Dec 2026 10:44:16 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-28-2026-2026-12-28</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-28-2026-2026-12-28.mp3" length="14401245" type="audio/mpeg"/>
+      <itunes:duration>863</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 27, 2026</title>
       <description>Pippa and Theadore cover the Pistons winning in Chicago behind Isaiah Joe after losing John Collins in the first minute, the Lions officially clinching a playoff spot with Amon-Ra St. Brown questionable for Monday night, Ohio State&#x27;s running back portal fit, South Carolina losing two starters before the Birmingham Bowl, and Dayton&#x27;s Atlantic Ten opener picture.</description>
