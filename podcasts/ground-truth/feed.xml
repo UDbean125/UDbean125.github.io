@@ -7,7 +7,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 14:11:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:11:17 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - December 29, 2026</title>
+      <description>Alabama awards the final I-59 northbound reconstruction contract, Ohio approves a 500 megawatt behind the meter plant for a Licking County data center, a Jemison data center misses its tax abatement deadline, Piketon financing holds its timetable, and Kittery water work supports Portsmouth Naval Shipyard.</description>
+      <pubDate>Tue, 29 Dec 2026 11:16:19 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-december-29-2026-2026-12-29</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-december-29-2026-2026-12-29.mp3" length="10880402" type="audio/mpeg"/>
+      <itunes:duration>647</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 28, 2026</title>
       <description>Pippa and Theadore cover Wilson County Tennessee first data center zoning rules, a stalled Lenox Township Michigan campus hearing, a Virginia Route 58 interchange award, a Maine hospital replacement filing, the Great American Rail Trail reaching nearly 56 percent complete, and the Revit 2027.3 and 2027.4 Forma updates.</description>

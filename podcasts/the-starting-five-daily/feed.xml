@@ -7,7 +7,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 14:11:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:11:17 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -23,6 +23,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 29, 2026</title>
+      <description>Pippa and Theadore cover the Lions&#x27; 17-10 Monday night win over the Giants, the Pistons&#x27; emergency center plan, Ohio State&#x27;s extended transfer portal window and the Luke Wafle news, South Carolina&#x27;s Birmingham Bowl against East Carolina, and Dayton&#x27;s Atlantic Ten opener against La Salle.</description>
+      <pubDate>Tue, 29 Dec 2026 10:44:28 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-29-2026-2026-12-29</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-29-2026-2026-12-29.mp3" length="13921846" type="audio/mpeg"/>
+      <itunes:duration>833</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 28, 2026</title>
       <description>Pippa and Theadore on the Pistons holding off Portland without their stars, Amon-Ra St. Brown&#x27;s game-time rib decision for Monday Night Football against the Giants, Ohio State&#x27;s transfer portal shopping list, South Carolina&#x27;s final Birmingham Bowl prep, and Dayton&#x27;s Atlantic 10 opener.</description>
