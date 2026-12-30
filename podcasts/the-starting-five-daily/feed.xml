@@ -8,7 +8,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 22:34:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:11:25 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,6 +24,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 30, 2026</title>
+      <description>Pippa and Theadore cover South Carolina&#x27;s 35-27 Birmingham Bowl comeback win over East Carolina behind record-breaking LaNorris Sellers, Brian Branch&#x27;s negative tests and concussion protocol, Chris Hubbard out for the season, Jalen Duren questionable for the Pistons against New Orleans, Luke Wafle&#x27;s reversal at USC, and Dayton&#x27;s Atlantic Ten opener against La Salle.</description>
+      <pubDate>Wed, 30 Dec 2026 10:43:33 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-30-2026-2026-12-30</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-30-2026-2026-12-30.mp3" length="13256037" type="audio/mpeg"/>
+      <itunes:duration>791</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 29, 2026</title>
       <description>Pippa and Theadore cover the Lions&#x27; 17-10 Monday night win over the Giants, the Pistons&#x27; emergency center plan, Ohio State&#x27;s extended transfer portal window and the Luke Wafle news, South Carolina&#x27;s Birmingham Bowl against East Carolina, and Dayton&#x27;s Atlantic Ten opener against La Salle.</description>
