@@ -8,7 +8,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 14:11:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:11:21 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,6 +24,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - December 31, 2026</title>
+      <description>Pippa and Theadore close out 2026 with the Pistons&#x27; 115-97 win over New Orleans in Jalen Duren&#x27;s return, the Lions&#x27; lengthy Wednesday injury report ahead of the NFC North title game at Chicago, Ohio State&#x27;s portal predictions and quarterback depth plan, South Carolina&#x27;s December 30 portal wave and Matt Fuller&#x27;s return, and Dayton&#x27;s 81-66 Atlantic Ten opening win over La Salle.</description>
+      <pubDate>Thu, 31 Dec 2026 10:44:08 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-december-31-2026-2026-12-31</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-december-31-2026-2026-12-31.mp3" length="13765111" type="audio/mpeg"/>
+      <itunes:duration>823</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - December 30, 2026</title>
       <description>Pippa and Theadore cover South Carolina&#x27;s 35-27 Birmingham Bowl comeback win over East Carolina behind record-breaking LaNorris Sellers, Brian Branch&#x27;s negative tests and concussion protocol, Chris Hubbard out for the season, Jalen Duren questionable for the Pistons against New Orleans, Luke Wafle&#x27;s reversal at USC, and Dayton&#x27;s Atlantic Ten opener against La Salle.</description>
