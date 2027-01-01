@@ -8,7 +8,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 14:11:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:11:22 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,6 +24,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - January 1, 2027</title>
+      <description>Pippa and Theadore open 2027 with a proposed 1.91 billion dollar Rome Georgia data center campus, Wake Forest advancing its S Line rail hub, EnergyUnited breaking ground in Mooresville, and New Hampshire publishing dated lettings under its 4.9 billion dollar Ten Year Plan.</description>
+      <pubDate>Fri, 01 Jan 2027 11:17:05 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-january-1-2027-2027-01-01</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-january-1-2027-2027-01-01.mp3" length="10122770" type="audio/mpeg"/>
+      <itunes:duration>607</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - December 31, 2026</title>
       <description>Pippa and Theadore close twenty twenty six with New York&#x27;s ninety two million dollar climate resiliency awards, Wolf Summit&#x27;s move into equipment installation in West Virginia, a two hundred fifty million dollar conditional federal loan for Forge Nano&#x27;s Morrisville battery plant, a one hundred fifty million dollar Radford modernization contract, and Autodesk and Graitec updates for January.</description>
