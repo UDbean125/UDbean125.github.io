@@ -8,7 +8,7 @@
     <description>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 14:11:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:11:23 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily sports briefing covering only the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton men&#x27;s basketball, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,6 +24,16 @@
     </image>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Starting Five - January 2, 2027</title>
+      <description>Daily coverage of the Detroit Lions, Detroit Pistons, Ohio State football, South Carolina football, and Dayton basketball with Pippa and Theadore.</description>
+      <pubDate>Sat, 02 Jan 2027 13:29:26 GMT</pubDate>
+      <guid isPermaLink="false">the-starting-five-january-2-2027-2027-01-02</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/the-starting-five-daily/episodes/the-starting-five-january-2-2027-2027-01-02.mp3" length="13454948" type="audio/mpeg"/>
+      <itunes:duration>839</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Starting Five - January 1, 2027</title>
       <description>Pippa and Theadore open 2027 with Jahmyr Gibbs and the Lions injury report before Chicago, the Pistons hosting a wounded Orlando team, Ohio State&#x27;s draft decision clock, South Carolina&#x27;s receiver exodus, and Dayton&#x27;s road test at Davidson.</description>

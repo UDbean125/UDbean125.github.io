@@ -8,7 +8,7 @@
     <description>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</description>
     <language>en-us</language>
     <copyright>Hen Solutions LLC</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 14:11:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:11:22 GMT</lastBuildDate>
     <itunes:author>Hen Solutions LLC</itunes:author>
     <itunes:summary>A daily briefing for AECO professionals across the Eastern United States: territory headlines, infrastructure and construction news, a technology pulse, and Graitec and Autodesk updates, hosted by Pippa and Theadore. A Hen Solutions LLC production · hen-solutions.com</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -24,6 +24,16 @@
     </image>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ground Truth - January 2, 2027</title>
+      <description>Pippa and Theadore cover Michigan releasing the 115.3 million dollar US 127 reconstruction for award and starting M 66 in Ionia, Mocksville setting January 5 hearings on a 200 megawatt data center agreement, and Virginia&#x27;s GS 5 data center rate class taking effect.</description>
+      <pubDate>Sat, 02 Jan 2027 13:32:58 GMT</pubDate>
+      <guid isPermaLink="false">ground-truth-january-2-2027-2027-01-02</guid>
+      <enclosure url="https://udbean125.github.io/podcasts/ground-truth/episodes/ground-truth-january-2-2027-2027-01-02.mp3" length="11310308" type="audio/mpeg"/>
+      <itunes:duration>705</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ground Truth - January 1, 2027</title>
       <description>Pippa and Theadore open 2027 with a proposed 1.91 billion dollar Rome Georgia data center campus, Wake Forest advancing its S Line rail hub, EnergyUnited breaking ground in Mooresville, and New Hampshire publishing dated lettings under its 4.9 billion dollar Ten Year Plan.</description>
